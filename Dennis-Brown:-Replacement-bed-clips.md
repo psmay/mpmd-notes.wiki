@@ -200,17 +200,17 @@ Getting the home sensors aligned can now take place.
 
 # Images
 
-1.	Clip is printed on a raft.	https://www.facebook.com/photo?fbid=1609112445868492&set=pcb.2134979383184203
-2.	Clips all installed.	https://www.facebook.com/photo?fbid=1619322081514195&set=pcb.2134979383184203
-3.	All parts and tools needed for a clip.	https://www.facebook.com/photo/?fbid=1619321871514216&set=pcb.2134979383184203
-4.	All parts and tools needed for a clip.	https://www.facebook.com/photo?fbid=1619321874847549&set=pcb.2134979383184203
-5.	Clip top view (focus!). Both screws accessible with 1/16" hex key	https://www.facebook.com/photo/?fbid=1619321854847551&set=pcb.2134979383184203
-6.	Side view, ready to install.	https://www.facebook.com/photo?fbid=1619322011514202&set=pcb.2134979383184203
-7.	Assembled!	https://www.facebook.com/photo?fbid=1619322051514198&set=pcb.2134979383184203
-8.	Bottom view.	https://www.facebook.com/photo?fbid=1619322098180860&set=pcb.2134979383184203
-9.	Roll clip on beveled side into hole. It is a tight fit to get it in and may require some convincing. Note, pointed side of hex nut is up. It will not go in with flat side up.	https://www.facebook.com/photo?fbid=1619322271514176&set=pcb.2134979383184203
-10.	Clip is tightened up with hex wrench like this, so not too much leverage and over-tightened. Loosen 4-40 screw first so it will not press down on the bed while tightening the mounting screw.	https://www.facebook.com/photo?fbid=1619322248180845&set=pcb.2134979383184203
-11.	Clip is fine adjusted with hex key like this, so more control over adjustment.	https://www.facebook.com/photo?fbid=1619322198180850&set=pcb.2134979383184203
-12.	Clip in adjusted position. It only touches bed at one point. Bed must not touch the end of the clip and must move freely. If it does touch, adjust screw position or sand a little off front of clip.	https://www.facebook.com/photo?fbid=1619322138180856&set=pcb.2134979383184203
-13.	Full OpenSCAD program model.	https://www.facebook.com/photo?fbid=1619321944847542&set=pcb.2134979383184203
-14.	Cura 3.3b Layer view and Shell settings.	https://www.facebook.com/photo?fbid=1619321981514205&set=pcb.2134979383184203
+1.	[[30264359_1609112449201825_1835878371901308928_n.jpg|Clip is printed on a raft.]]	https://www.facebook.com/photo?fbid=1609112445868492&set=pcb.2134979383184203
+2.	[[30729770_1619322088180861_5452197868280479744_n.jpg|Clips all installed.]]	https://www.facebook.com/photo?fbid=1619322081514195&set=pcb.2134979383184203
+3.	[[30723825_1619321884847548_8731691885980024832_n.jpg|All parts and tools needed for a clip.]]	https://www.facebook.com/photo/?fbid=1619321871514216&set=pcb.2134979383184203
+4.	[[30705170_1619321894847547_1811063339355209728_n.jpg|All parts and tools needed for a clip.]]	https://www.facebook.com/photo?fbid=1619321874847549&set=pcb.2134979383184203
+5.	[[30714833_1619321861514217_6525291169398652928_n.jpg|Clip top view (focus!). Both screws accessible with 1/16" hex key]]	https://www.facebook.com/photo/?fbid=1619321854847551&set=pcb.2134979383184203
+6.	[[30726067_1619322018180868_8737689859348496384_n.jpg|Side view, ready to install.]]	https://www.facebook.com/photo?fbid=1619322011514202&set=pcb.2134979383184203
+7.	[[30738148_1619322054847531_7691662024790507520_n.jpg|Assembled!]]	https://www.facebook.com/photo?fbid=1619322051514198&set=pcb.2134979383184203
+8.	[[30726191_1619322104847526_3857555938105884672_n.jpg|Bottom view.]]	https://www.facebook.com/photo?fbid=1619322098180860&set=pcb.2134979383184203
+9.	[[30729618_1619322278180842_4628720047701884928_n.jpg|Roll clip on beveled side into hole. It is a tight fit to get it in and may require some convincing. Note, pointed side of hex nut is up. It will not go in with flat side up.]]	https://www.facebook.com/photo?fbid=1619322271514176&set=pcb.2134979383184203
+10.	[[30728881_1619322251514178_5335146364353380352_n.jpg|Clip is tightened up with hex wrench like this, so not too much leverage and over-tightened. Loosen 4-40 screw first so it will not press down on the bed while tightening the mounting screw.]]	https://www.facebook.com/photo?fbid=1619322248180845&set=pcb.2134979383184203
+11.	[[30713356_1619322201514183_7931031676161884160_n.jpg|Clip is fine adjusted with hex key like this, so more control over adjustment.]]	https://www.facebook.com/photo?fbid=1619322198180850&set=pcb.2134979383184203
+12.	[[30711894_1619322144847522_4473285112540168192_n.jpg|Clip in adjusted position. It only touches bed at one point. Bed must not touch the end of the clip and must move freely. If it does touch, adjust screw position or sand a little off front of clip.]]]https://www.facebook.com/photo?fbid=1619322138180856&set=pcb.2134979383184203
+13.	[[30710335_1619321951514208_5345250639989440512_n.jpg|Full OpenSCAD program model.]]	https://www.facebook.com/photo?fbid=1619321944847542&set=pcb.2134979383184203
+14.	[[30707049_1619321984847538_6834884472362500096_n.jpg|Cura 3.3b Layer view and Shell settings.]]	https://www.facebook.com/photo?fbid=1619321981514205&set=pcb.2134979383184203
