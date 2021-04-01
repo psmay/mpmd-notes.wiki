@@ -12,12 +12,12 @@ How to make springs for the upgraded MPMD bed switches seen in this post:
 
 The OpenSCAD text for this object is in the first comment. The OpenSCAD file is here:
 
-[BedClipSpringFixture.scad](../BedClipSpringFixture.scad)
+[BedClipSpringFixture.scad](./BedClipSpringFixture.scad)
 (Source: https://www.facebook.com/groups/mpminideltaowners/permalink/2470705542944917/)
 
 The .stl file is here:
 
-[BedClipSpringFixture.stl](../BedClipSpringFixture.stl)
+[BedClipSpringFixture.stl](./BedClipSpringFixture.stl)
 (Source: https://www.facebook.com/groups/mpminideltaowners/permalink/2470709502944521/)
 
 2) Bend new bed springs from jumbo paper clips. They are the jumbo size, made from shiny smooth 1mm thick steel wire. They are about 46-47mm (1.84") long.
