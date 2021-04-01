@@ -28,7 +28,7 @@ Unless you are an electronics DIYer, I highly recommend getting an already kitte
 
 If you are or want to become handy with electrical projects, I list the parts and amazon prime sources that I have used or equivalents I could find. You may already have some or most of these parts or know of other places to get them in smaller quantities at a better price.
 
-## PARTS list and sources:
+### PARTS list and sources:
 
 (1) 0.3" x 0.7" 0.1" perforated proto board
 
@@ -100,7 +100,7 @@ https://www.amazon.com/gp/product/B00FZS2GGI/
 
 https://www.amazon.com/3M-8-5-468MP-Adhesive-Transfer-Length/dp/B06Y34587N/
 
-## ASSEMBLY Instructions for the inverter board:
+### ASSEMBLY Instructions for the inverter board:
 
 1) Start by soldering the wires from the JST 3 pin connectors onto the PCB. Only two wires on each connector are used. In the wire set I linked to, it is the yellow wire that is not used. Solder the two red wires in the same hole as shown in the underside photo, then the two black wires. Do not overheat the connection or the insulation will melt. The yellow wires can be removed. If you put some pointed tweezers under and lift the plastic catch, the wire and contact will slide right out.
 2) Next insert the 2N3904 transistor into the 3 holes as shown in the underside photo. The red outlines show where the flat is on the package. The leads do not match the holes directly, so they will have to be gently pressed and wiggled to get it to go down most of the way. The transistor will stand off the board about the height of the resistor body diameter. Bend the leads over slightly so it does not fall back out of the holes.
