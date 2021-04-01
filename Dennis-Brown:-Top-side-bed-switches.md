@@ -11,7 +11,7 @@ How to upgrade your MPMD bed switches to make a major improvement in automatic b
 
 This post is an overview of the problems and solution with links to more detailed posts with the how to instructions. It is a component to "My printer tune up and alignment process":
 
-https://www.facebook.com/groups/mpminideltaowners/permalink/2058169440865198/
+[[Dennis Brown: My printer tune up and alignment process and needed upgrades]]
 
 Problem #1: The current bed rests on three switches that establish a plane that is theoretically square to the three vertical rails (actually the 6 vertical smooth rods). However, those switches are often not very square to the rails. It is a luck of the assembly draw.
 
@@ -27,7 +27,7 @@ In this upgrade, new springs will be added under the bed which lift the bed up i
 
 It may sound complicated, but half the work is already done if you have installed the binder clip bed hold downs upgrade, which is a pre-requisite for this. Step C2 of the alignment post linked to at the top of this post:
 
-https://www.facebook.com/groups/mpminideltaowners/permalink/2134979383184203/
+[[Dennis Brown: Replacement bed clips]]
 
 This upgrade is broken down into 14 steps. Steps 1-6 marked with * are already done if you obtain an assembled parts kit from ***To Be Determined***. All the required parts for a kit are shown in the photos.
 
@@ -37,7 +37,7 @@ Most steps are in separate posts to make related photos easier to navigate:
 
 2*) Bend new bed springs from jumbo paper clips.
 
-https://www.facebook.com/groups/mpminideltaowners/permalink/2469844073031064/
+[[Dennis Brown: Top side bed switches: Bending the springs]]
 
 3*) 3D Print the circuit board holder.
 
@@ -45,7 +45,7 @@ https://www.facebook.com/groups/mpminideltaowners/permalink/2469844073031064/
 
 5*) Assemble the bed switch wire connectors.
 
-https://www.facebook.com/groups/mpminideltaowners/permalink/2471312799550858/
+[[Dennis Brown: Top side bed switches: Assembling the switches]]
 
 6*) Make up foam pad springs. I bought a roll of 1/16" thick x 0.5" x 36 yards polyethylene mounting foam from Amazon for $11. This is an incredibly useful foam mounting tape for many projects, and it does not deteriorate over time:
 
@@ -55,7 +55,7 @@ We need 1/8" thick foam, so I folded a short piece in half the long way so the s
 
 7) Install the Binder clip bed hold down upgrade if not already done. Step C2 of the alignment post:
 
-https://www.facebook.com/groups/mpminideltaowners/permalink/2134979383184203/
+[[Dennis Brown: Replacement bed clips]]
 
 8) Install the foam pads under the binder clips. Remove the release paper from one side. Stick the sticky side down back far enough so it does not cover the mounting screw head, as shown in the photos. Do not remove the release paper from the top. It stays on to keep from sticking to the binder clip and attracting bits of junk. The foam is a spring that will make sure the binder clip stays up against the adjustment screw.
 
@@ -89,7 +89,7 @@ The binder clips drop down after all 3 brass contacts are in place and the adjus
 
 14) Align the bed square to the rails. I have done this operation using a machinists precision square. However, I made a custom tool that makes it much easier to do this step. Here is the how to post to make your own tool:
 
-https://www.facebook.com/groups/mpminideltaowners/permalink/2508343282514476/
+[[Dennis Brown: Bed alignment square tool]]
 
 Start with all three adjustment screws adjusted to having a very small gap of the bed floating above the original bed switches (~0.5mm). You can just press on the bed near each switch and you can see how far it moves freely before touching the switch.
 
