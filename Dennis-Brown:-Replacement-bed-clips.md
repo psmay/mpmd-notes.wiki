@@ -46,17 +46,27 @@ You may wonder why no metric screws? I tried, but the metric sizes did not fit t
 
 The text for the SCAD model is in a reply to this post if you want to get to the source. It is also in a screenshot in the pictures.
 
+[MPMD_BinderBedClip scad](./MPMD_BinderBedClip.scad)
+(Source: https://www.facebook.com/groups/mpminideltaowners/permalink/2134979383184203/?comment_id=2136028969745911)
+
 The .stl file is in the files section. Slice it with a raft and 0.14mm layer height. No infill. 6mm wall thickness will make sure it is a solid part. Print one part first and make sure the hole sizes are good:
 
-https://www.facebook.com/groups/mpminideltaowners/2136026146412860/
+* [MPMD_BinderBedClip stl (version 2) (use this version)](./MPMD_BinderBedClip-v2.stl)
+* [MPMD_BinderBedClip stl (version 1)](./MPMD_BinderBedClip-v1.stl)
+
+(Source: https://www.facebook.com/groups/mpminideltaowners/2136026146412860/)
 
 Here is the Cura profile I used:
 
-https://www.facebook.com/groups/mpminideltaowners/2136109069737901/
+[BinderBedClip.curaprofile](./BinderBedClip.curaprofile)
+(Source: https://www.facebook.com/groups/mpminideltaowners/2136109069737901/)
 
 You can also print it from a .gcode file that I already sliced to make good parts. You will have to edit the file text with the temperature for the hot end and bed and the type of G29 you currently use on your machine to get good prints. You could also just replace the startup gcode with the startup gcode you use on your current slicer. The .gcode file prints slow, so it takes 30 minutes per print:
 
-https://www.facebook.com/groups/mpminideltaowners/2136024293079712/
+* [BinderBedClip gcode (version 2) (use this version)](./BinderBedClip-v2.gcode)
+* [BinderBedClip gcode (version 1)](./BinderBedClip-v1.gcode)
+
+(Source: https://www.facebook.com/groups/mpminideltaowners/2136024293079712/)
 
 (2) Binder clips (remove 3 wire handles). They are sprung too wide for this application. I squeezed them together at the neck with some chain nose pliers and that set them just about perfect. You want them to be just a little bit wider than the space between the ribs where they go.
 
@@ -96,7 +106,7 @@ The second assumption is that the steel plate that supports the bed, switches an
 
 [Edit: The post for my top of bed switches describe the alignment process and also point to making the speed square fixture. The difference is that with my top of bed switches that alignment is with a screw adjustment rather than a shim.]
 
-https://www.facebook.com/groups/mpminideltaowners/permalink/2469383709743767/
+[[Dennis Brown: Top side bed switches]]
 
 [Edit: Shimming the bed without top of bed switches is tedious.
 
@@ -132,7 +142,7 @@ The pictures can help with the assembly.
 
 I explain it again a little differently in this comment:
 
-> https://www.facebook.com/photo.php?fbid=1656895247756878&set=p.1656895247756878&type=3
+> (Source: https://www.facebook.com/photo.php?fbid=1656895247756878&set=p.1656895247756878&type=3)
 >
 > In case you are having trouble with the instructions for how to
 > install the clips, here it is explained another way.
